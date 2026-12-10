@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/jpybase/__init__.py
+src/jpybase/container.py
+src/jpybase/domain.py
+src/jpybase/event_bus.py
+src/jpybase/service_provider.py
+src/jpybase/transactions.py
+src/jpybase.egg-info/PKG-INFO
+src/jpybase.egg-info/SOURCES.txt
+src/jpybase.egg-info/dependency_links.txt
+src/jpybase.egg-info/requires.txt
+src/jpybase.egg-info/top_level.txt
+tests/test_core_as_exemple.py
+tests/test_service_provider.py

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61."]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jpybase"
+version = "0.."
+description = "Este projeto vem consolidar as classes do core do meu atual side project.Com essas classes separadas e versionadas, tento trazer as melhores praticas para os meus projetos futuros, mantendo a retrocompatibilidade # organização."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.",
+    "pytest-asyncio>=0.23",
+    "anyio>=0."
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
