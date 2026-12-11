@@ -2,13 +2,13 @@
 Provedor de Serviços para o módulo Core (CoreServiceProvider).
 """
 
-from jpybase.container import AppContainer, ServiceProvider
+from jpybase.container import AppContainer
 from jpybase.event_bus import EventDispatcher
 from jpybase.transactions import TransactionBatchManager
-from jpybase.modules.dsl.selector.provider import SelectorServiceProvider
+from jpybase.protocols import ServiceProviderProtocol
 
 
-class CoreServiceProvider(ServiceProvider):
+class ServiceProvider(ServiceProviderProtocol):
     """
     Provedor do Módulo Core.
     Registra os serviços compartilhados no AppContainer (EventDispatcher e TransactionBatchManager).
@@ -24,8 +24,6 @@ class CoreServiceProvider(ServiceProvider):
         if not container.is_registered("TransactionBatchManager"):
             container.register_singleton("TransactionBatchManager", TransactionBatchManager())
 
-        selector_provider = SelectorServiceProvider()
-        selector_provider.register(container)
 
     def boot(self, container: AppContainer) -> None:
         """

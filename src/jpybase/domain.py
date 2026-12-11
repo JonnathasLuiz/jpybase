@@ -6,10 +6,9 @@ from abc import ABC
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional, TYPE_CHECKING
 
-from jpybase.modules.dsl.selector.domain import SelectableNode
+from jpybase.protocols import SelectableNode, Regime
 
-if TYPE_CHECKING:
-    from jpybase.modules.dsl.governance.domain import Regime
+
 
 
 class Entity(ABC):
