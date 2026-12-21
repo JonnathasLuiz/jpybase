@@ -3,11 +3,11 @@ Testes unitários para o módulo Core (AppContainer, EventDispatcher, Transactio
 """
 
 import pytest
-from src.core.container import AppContainer, ServiceProvider, ServiceNotFoundError
-from src.core.event_bus import EventDispatcher
-from src.core.transactions import TransactionBatchManager, TransactionError
-from src.core.domain import Entity, ValueObject, AggregateRoot, ExecutionContext
-from src.core.service_provider import CoreServiceProvider
+from jpybase.container import AppContainer, ServiceProvider, ServiceNotFoundError
+from jpybase.event_bus import EventDispatcher
+from jpybase.transactions import TransactionBatchManager, TransactionError
+from jpybase.domain import Entity, ValueObject, AggregateRoot, ExecutionContext
+from jpybase.provider import ServiceProvider
 
 
 class DummyService:

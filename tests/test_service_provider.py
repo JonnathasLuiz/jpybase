@@ -1,6 +1,6 @@
 import pytest
 
-from jpybase import ServiceProvider
+from jpybase.provider import ServiceProvider
 
 class TestProvider:
 
@@ -9,7 +9,7 @@ class TestProvider:
         provider = ServiceProvider()
         
         
-        assert callable(provider, 'boot')
+        assert callable(provider.boot)
 
 
     
