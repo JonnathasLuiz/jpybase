@@ -5,6 +5,8 @@ Módulo do Container de Inversão de Controle (IoC) e Provedores de Serviço.
 from abc import ABC, abstractmethod
 from typing import Any, Callable, Dict, List, TypeVar
 
+from jpybase import ServiceProviderProtocol
+
 T = TypeVar("T")
 FactoryCallable = Callable[["AppContainer"], Any]
 
@@ -100,7 +102,7 @@ class AppContainer:
         """
         return key in self._singletons or key in self._factories
 
-    def register_provider(self, provider: ServiceProvider) -> None:
+    def register_provider(self, provider: ServiceProviderProtocol) -> None:
         """
         Registra um ServiceProvider no container e executa seu método `register`.
 
