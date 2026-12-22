@@ -10,8 +10,8 @@ from jpybase.provider import ServiceProvider
 from jpybase.protocols import ServiceProviderProtocol
 
 __all__ = [
-    "AppContainer",
     "ServiceProviderProtocol",
+    "AppContainer",
     "ServiceNotFoundError",
     "EventDispatcher",
     "EventListener",
