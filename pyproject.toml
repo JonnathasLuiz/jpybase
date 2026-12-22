@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "jpybase"
-version = "0.1.01"
+version = "0.1.1"
 description = "Este projeto vem consolidar as classes do core do meu atual side project.Com essas classes separadas e versionadas, tento trazer as melhores praticas para os meus projetos futuros, mantendo a retrocompatibilidade # organização."
 readme = "README.md"
 requires-python = ">=3.10"
