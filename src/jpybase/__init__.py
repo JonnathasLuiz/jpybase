@@ -7,10 +7,11 @@ from jpybase.event_bus import EventDispatcher, EventListener
 from jpybase.transactions import TransactionBatchManager, TransactionError
 from jpybase.domain import Entity, ValueObject
 from jpybase.provider import ServiceProvider
+from jpybase.provider import ServiceProviderProtocol
 
 __all__ = [
     "AppContainer",
-    "ServiceProvider",
+    "ServiceProviderProtocol",
     "ServiceNotFoundError",
     "EventDispatcher",
     "EventListener",
