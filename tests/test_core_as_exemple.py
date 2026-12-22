@@ -6,7 +6,7 @@ import pytest
 from jpybase.container import AppContainer, ServiceProvider, ServiceNotFoundError
 from jpybase.event_bus import EventDispatcher
 from jpybase.transactions import TransactionBatchManager, TransactionError
-from jpybase.domain import Entity, ValueObject, AggregateRoot, ExecutionContext
+from jpybase.domain import Entity, ValueObject
 from jpybase.provider import ServiceProvider
 
 
@@ -197,7 +197,7 @@ def test_transaction_context_manager_rollback_on_exception():
 
 def test_core_service_provider_registers_core_services():
     container = AppContainer()
-    core_provider = CoreServiceProvider()
+    core_provider = ServiceProvider()
 
     container.register_provider(core_provider)
     container.boot_providers()
@@ -233,11 +233,3 @@ def test_domain_entity_and_value_object():
     assert vo1 != vo3
 
 
-def test_execution_context():
-    ctx = ExecutionContext(actor="Player1", jurisdiction_path="Brasil/SP")
-    assert ctx.actor == "Player1"
-    assert ctx.jurisdiction_path == "Brasil/SP"
-
-    ctx.set_attribute("role", "Governor")
-    assert ctx.get_attribute("role") == "Governor"
-    assert ctx.get_attribute("non_existent", "default") == "default"

@@ -5,7 +5,7 @@ Módulo do Container de Inversão de Controle (IoC) e Provedores de Serviço.
 from abc import ABC, abstractmethod
 from typing import Any, Callable, Dict, List, TypeVar
 
-from jpybase import ServiceProviderProtocol
+from jpybase.protocols import ServiceProviderProtocol
 
 T = TypeVar("T")
 FactoryCallable = Callable[["AppContainer"], Any]
