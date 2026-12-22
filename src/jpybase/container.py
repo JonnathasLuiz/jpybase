@@ -19,7 +19,7 @@ class ServiceNotFoundError(Exception):
         self.key = key
 
 
-class ServiceProvider(ABC):
+class ServiceProvider(ABC, ServiceProviderProtocol):
     """
     Classe abstrata base para os Service Providers do sistema.
 
