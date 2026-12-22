@@ -56,7 +56,7 @@ class AppContainer:
     def __init__(self) -> None:
         self._singletons: Dict[str, Any] = {}
         self._factories: Dict[str, FactoryCallable] = {}
-        self._providers: List[ServiceProvider] = []
+        self._providers: List[ServiceProviderProtocol] = []
         self._booted: bool = False
 
     def register_singleton(self, key: str, instance: Any) -> None:
